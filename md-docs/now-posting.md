@@ -55,10 +55,11 @@
   5. `ox-2027-caution-and-limits`: 소화기·관절 피로 다스리기와 생월·일주에 따라 충의 강도가 달라지는 이유
 - 작성 지침: 2027년 정미년과 정면으로 충(丑未沖)을 이루는 소띠 특화 글. 충을 무조건 흉운으로 겁주지 않고, 묵은 환경을 정리하고 부동산·문서·직무 전환을 주도적으로 실행할 때 개운이 된다는 실전 기준을 제시.
 
-[ ] 103. 바쁘기만 했던 호랑이띠, 2027년 정미년에 현금이 모이는 사주 구조
+[완료] 103. 바쁘기만 했던 호랑이띠, 2027년 정미년에 현금이 모이는 사주 구조
 - slug: `tiger-fortune-2027`
 - 카테고리: `saju`
 - 작성 파일: `lib/blog/saju-posts.ts`
+- 완료 파일: `lib/blog/saju-posts.ts`
 - 권장 seoTitle: `범띠·호랑이띠 2027년 운세: 식상생재로 결실 맺는 재물운과 86·98·74년생 흐름`
 - 권장 seoTitleEn: `Tiger Zodiac 2027 Saju Forecast: Turning Hard Work into Financial Rewards in the Fire Goat Year`
 - 메인 키워드 KO: 2027년 호랑이띠 운세, 범띠 2027년 운세

@@ -10256,5 +10256,109 @@ export const sajuPosts: BlogPost[] = distributePublishedDates([
       { slug: 'year-pillar', category: 'saju', title: '년주(年柱) 완전 해설: 나의 뿌리와 조상, 그리고 초년운의 비밀' },
     ],
   },
-], '2026-01-05', 3, '2026-02-10', 1);
+], '2026-01-05', 3, '2026-02-10', 1).concat([
+  {
+    slug: 'tiger-fortune-2027',
+    title: '바쁘기만 했던 호랑이띠, 2027년 정미년에 현금이 모이는 사주 구조',
+    seoTitle: '2027년 호랑이띠 운세와 식상생재, 86·98·74년생의 일과 재물운',
+    seoTitleEn: '2027 Tiger Horoscope in Korean Saju: When Does Work Pay Off?',
+    description: '2027년 범띠 운세에서 식상생재가 뜻하는 바를 납품·잔금·성과 평가 사례로 풉니다. 1998년생부터 1950년생까지 다섯 생년의 비교표와 띠 풀이의 한계도 담았습니다.',
+    descriptionEn: 'Follow the Wood, Fire and Earth sequence in the 2027 Tiger horoscope through unpaid invoices, shared budgets and examples for five Tiger birth years.',
+    keywords: ['2027년 호랑이띠 운세', '범띠 2027년 운세', '정미년 호랑이띠', '1986년생 2027년 운세', '1998년생 2027년 운세', '1974년생 2027년 운세'],
+    keywordsEn: ['2027 Tiger horoscope', 'tiger zodiac fortune 2027', '1986 tiger fortune 2027', '1998 tiger horoscope 2027', 'Korean zodiac tiger money luck'],
+    publishedAt: '2026-11-30',
+    category: 'saju',
+    toc: [
+      { id: 'tiger-2027-output-to-wealth', title: '2027년 호랑이띠 운세에서 식상생재를 읽는 이유' },
+      { id: 'tiger-2027-business-and-pay', title: '납품은 끝났는데 통장 잔액은 그대로라면' },
+      { id: 'tiger-2027-birth-year-table', title: '1998·1986·1974·1962·1950년생이 각자 꺼내 볼 장부' },
+      { id: 'tiger-2027-love-and-family', title: '둘이 모은 돈을 언제 어디에 쓸까' },
+      { id: 'tiger-2027-burnout-and-balance', title: '일을 잘 끝내고도 다음 일을 시작할 힘이 없을 때' },
+    ],
+    tocEn: [
+      { id: 'tiger-2027-output-to-wealth', title: 'Why the 2027 Tiger horoscope follows work through to payment' },
+      { id: 'tiger-2027-business-and-pay', title: 'The missing step between delivery and payday' },
+      { id: 'tiger-2027-birth-year-table', title: 'Five Tiger birth years and five ways to read the same offer' },
+      { id: 'tiger-2027-love-and-family', title: 'When one partner counts a bonus before it arrives' },
+      { id: 'tiger-2027-burnout-and-balance', title: 'What sustained effort costs in a Fire Goat year' },
+    ],
+    contentKo: `
+<section>
+<p>일은 작년에 끝났는데 잔금은 올해 받는다면, 어느 해의 성과로 보아야 할까? 2027년 호랑이띠 운세를 읽을 때 눈여겨볼 대목이 바로 그 시차다. 정미년의 식상생재(食傷生財)는 애써 만든 결과물이 어떤 과정을 거쳐 내 몫으로 돌아오는지 설명하는 명리의 표현이다. 이미 끝낸 일 하나를 떠올리면 올해 챙겨야 할 정산과 다음 일을 맡을 여유를 함께 짚어 볼 수 있다.</p>
+
+<h2 id="tiger-2027-output-to-wealth">2027년 호랑이띠 운세에서 식상생재를 읽는 이유</h2>
+<p>인목(寅木)은 봄에 자라는 나무에 해당한다. 명리에서 나무는 불을 살리고 불은 흙을 낳는다. 2026년 병오(丙午)는 위아래에 불이 놓였지만 2027년 정미(丁未)는 위에 정화, 아래에 미토를 둔다. 목에서 화를 거쳐 토에 이르는 순서를 일에 빗대면, 손에 익힌 기술로 결과물을 만들고 그 결과물에 대가를 매기는 과정이다. 작년 내내 익힌 요리법을 올해 주문받을 수 있는 메뉴로 정리하는 모습을 떠올리면 쉽다.</p>
+<p>여기서 식상은 내가 만들어 밖으로 내놓는 것, 재성은 내가 다루는 재물이나 자원을 가리킨다. 인목의 본기인 갑목을 임시 기준으로 놓으면 정화는 상관, 미토의 본기인 기토는 정재가 된다. 그래서 범띠의 정미년 풀이에 식상생재라는 말이 등장한다. 개인 사주의 십성을 정하는 기준은 태어난 날의 천간인 일간이다. 갑목 일간과 인년생은 서로 다른 조건이므로 띠만 보고 개인에게 정재가 들어온다고 단정할 수 없다. <a href="/saju/wealth-luck">내 일간을 기준으로 재성을 읽는 법</a>도 함께 볼 수 있다.</p>
+
+<h2 id="tiger-2027-business-and-pay">납품은 끝났는데 통장 잔액은 그대로라면</h2>
+<p>디자이너가 120만 원짜리 작업을 끝내고 선금 40만 원을 받았다고 하자. 잔금 80만 원의 지급 조건이 ‘최종 승인 후’인데 고객 쪽 승인 담당자가 바뀌었다. 이때 필요한 일은 시안을 하나 더 보내는 것일까? 이미 보낸 파일이 검수 대상인지, 새 담당자는 언제 확인할 수 있는지 한 통의 메일로 물으면 어디에서 정산이 멈췄는지 드러난다. 견적을 낼 때는 최종본의 형식, 수정 횟수, 확인할 사람과 지급일을 양쪽이 같은 뜻으로 이해하는지도 살펴본다.</p>
+<p>확장을 고민할 때는 다음 주문에 먼저 들어갈 돈을 달력에 적어 보자. 잔금은 다음 달인데 재료비와 외주비는 이번 주에 나간다면 주문이 늘수록 먼저 내야 할 돈도 커진다. 기존 건을 나눠 납품하고 중간 정산을 받을 수 있는지 묻는 편이 현실적이다. 월급을 받는 사람에게 같은 질문은 평가 일정으로 바뀐다. 프로젝트가 끝나는 날과 평가 자료를 제출하는 날이 다르면, 마무리 보고서에 내 역할과 확인 가능한 결과를 미리 남길 수 있다.</p>
+
+<h2 id="tiger-2027-birth-year-table">1998·1986·1974·1962·1950년생이 각자 꺼내 볼 장부</h2>
+<p>다섯 생년 모두 지지는 인(寅)이지만 그 위의 천간은 다르다. 특히 1986년생의 병화와 1998년생의 무토는 각각 결과를 드러내는 단계와 그 결과를 담아 두는 단계를 떠올리게 한다. 아래 표는 각 생년에 일어날 사건을 예고하는 표가 아니다. 내 생활에 비슷한 사례가 있다면 다른 생년의 질문도 가져다 쓸 수 있다.</p>
+<table><caption>정미년 범띠 생년별 정산 사례</caption><thead><tr><th scope="col">생년·년주</th><th scope="col">생활 장면</th><th scope="col">확인할 내용</th></tr></thead><tbody>
+<tr><th scope="row">1998 무인</th><td>첫 유료 의뢰</td><td>시안 세 개를 보낸 뒤 최종본 한 개를 납품한다면 어느 단계에서 얼마를 받는지 견적서에 나눠 적는다.</td></tr>
+<tr><th scope="row">1986 병인</th><td>팀 성과와 개인 보상</td><td>팀 전체 매출과 내가 책임진 거래를 구분해 기록한다. 평가 면담 전에 보상에 반영되는 기간을 확인한다.</td></tr>
+<tr><th scope="row">1974 갑인</th><td>오래 맡아 온 거래</td><td>거래처가 매년 같은 단가를 원한다면, 그동안 늘어난 배송 횟수와 대응 시간을 지난 주문서와 비교한다.</td></tr>
+<tr><th scope="row">1962 임인</th><td>경험을 전하는 일</td><td>후배에게 한 번 들려주는 조언과 매주 맡을 교육을 구분한다. 교안 수정과 질문 응대까지 포함한 시간을 세어 본다.</td></tr>
+<tr><th scope="row">1950 경인</th><td>자산과 생활비</td><td>가족에게 보여 줄 자산 목록에 당장 생활비로 쓸 수 있는 금액을 따로 적는다. 돌려받기로 한 돈은 날짜도 함께 남긴다.</td></tr>
+</tbody></table>
+<p>표의 연도는 입춘을 경계로 년주가 바뀌는 명리 기준이다. 가령 1998년 1월에 태어났다면 양력 연도만 보고 무인생 행을 고르기 전에 출생일의 년주부터 확인한다. 입춘 당일 출생은 출생 시각과 절입 시각도 대조해야 한다.</p>
+
+<h2 id="tiger-2027-love-and-family">둘이 모은 돈을 언제 어디에 쓸까</h2>
+<p>정재를 생활 속에서 가장 쉽게 이해하는 장면은 두 사람이 같은 돈에 다른 이름을 붙일 때다. 한 사람은 다음 달 받을 성과급을 여행 경비로 생각하고, 다른 사람은 이미 약속한 이사 비용에 넣어 두었다. 금액을 정확히 알아도 두 사람의 계산은 맞지 않는다. 함께 살 준비를 한다면 들어온 돈, 아직 받을 돈, 먼저 나가야 하는 돈을 종이에 나눠 쓰고 둘이 고를 수 있는 금액이 얼마인지 확인해 보자.</p>
+<p>가족을 돕는 데 쓰는 시간에도 비슷한 차이가 생긴다. 부모님 가게의 주말 주문을 한 번 처리해 준 일이 매주 맡는 일로 굳어지면 한쪽은 고마운 호의로, 다른 쪽은 일정에 넣어야 할 업무로 기억한다. 시작일과 마지막으로 도울 날을 함께 정하면 부탁하는 사람도 다음 사람을 구할 시간을 확보한다. 연애나 배우자 관계에서 정재라는 상징을 읽을 때 살필 것은 이런 약속의 지속 가능성이다.</p>
+
+<h2 id="tiger-2027-burnout-and-balance">일을 잘 끝내고도 다음 일을 시작할 힘이 없을 때</h2>
+<p>목이 화를 생하며 자기 기운을 내어 주는 작용을 설기(洩氣)라고 한다. 결과물이 잘 나왔는데도 새 주문 소식에 마음이 무거운 상황을 설명하는 비유다. 가령 매주 강의를 여는 사람이 수강료만 보고 한 반을 더 열면, 수업 뒤 질문에 답하고 다음 자료를 고치는 저녁 시간도 같이 늘어난다. 지난 회차를 준비부터 마지막 문의까지 달력에 복원해 보면 한 반을 더 받을 여유가 있는지 가늠할 수 있다.</p>
+<p>원국에 화·토가 많은 사람은 이미 밖으로 드러낸 일과 그 뒤에 붙는 관리 부담을 먼저 살펴볼 수 있다. 반대로 겨울에 태어나 찬 기운이 강한 명식이라면 같은 정화를 나무가 자랄 온기를 보태는 쪽으로 풀이하기도 한다. 어느 해석이 맞는지는 월지, 일주, 생시와 현재 대운을 함께 보아야 한다. <a href="/saju/year-pillar">년주에서 읽을 수 있는 범위</a>를 확인한 뒤, 올해 끝낸 일 하나를 골라 남은 대금과 남은 책임을 함께 적어 보자.</p>
+</section>
+`,
+    contentEn: `
+<section>
+<p>Which year gets the credit for a job delivered in December and paid in January? The 2027 Tiger horoscope in Korean Saju starts in the gap between those dates. The Fire Goat year gives readers a traditional way to think about how a skill becomes finished work, who accepts it, and when the maker actually receives something in return.</p>
+
+<h2 id="tiger-2027-output-to-wealth">Why the 2027 Tiger horoscope follows work through to payment</h2>
+<p>The Tiger is the branch called In in Korean. Its main element is Wood, the element associated with growth in spring. In the traditional sequence Wood feeds Fire, and Fire produces Earth. The names of two successive years make the change easy to see. The 2026 Fire Horse puts Fire in both the stem and the branch. The 2027 Fire Goat places a Fire stem over an Earth branch. Think of a cook who spent last year testing recipes. This year the question is which dish can go on the menu at a price that covers a whole evening in the kitchen.</p>
+<p>In a Saju reading, output covers what someone expresses or makes. Wealth covers resources the person can handle. Using the Tiger’s principal hidden stem, Yang Wood, as a reference, the year’s Yin Fire represents expressive output and the Goat’s principal Yin Earth represents Direct Wealth. This is the reasoning behind the phrase “output generates wealth.” To identify those roles in your personal chart, a reader starts with the stem of your birth day. Being born in a Tiger year alone does not establish that you have a Wood Day Master. The <a href="/en/saju/wealth-luck">guide to wealth stars by Day Master</a> explains that calculation.</p>
+
+<h2 id="tiger-2027-business-and-pay">The missing step between delivery and payday</h2>
+<p>Consider a photographer who has delivered the proofs for a restaurant opening. The restaurant manager loved them and asked about a second location. Meanwhile the balance for the first shoot is still outstanding. It turns out that the manager can select the pictures, but the accounts team needs a purchase order number before it can process the invoice. An afternoon spent finding that number would do more for the first job than an afternoon spent preparing samples for the second. That is a very ordinary way for the Fire to Earth sequence to break down.</p>
+<p>Put the two jobs on one calendar. Mark the day you must pay the assistant for the first shoot, the day you need to reserve equipment for the second, and the date the restaurant expects to release payment. If both costs fall before the first payment, a bigger booking creates a bigger gap. Discussing a deposit or splitting delivery into two accepted batches gives both parties a concrete choice. There is no need to derive a lucky billing date from the animal sign.</p>
+<p>For a salaried employee the equivalent missing step might be a review deadline. A team can deliver an excellent launch the week after managers submit their evidence for the annual pay round. Ask when the evidence is collected, who will see it, and whether an interim result can be recorded. A dated account of your contribution is something you can carry into that conversation.</p>
+
+<h2 id="tiger-2027-birth-year-table">Five Tiger birth years and five ways to read the same offer</h2>
+<p>All five cohorts below share the Tiger branch. Their year stems differ, cycling through Earth, Fire, Wood, Water and Metal as you read down the table. The examples give each reader a specific way to use the annual theme. An older Tiger starting a first commission can use the first row just as readily as a younger one.</p>
+<table><caption>Examples by birth year in the Fire Goat year</caption><thead><tr><th scope="col">Birth year</th><th scope="col">Situation</th><th scope="col">Question to ask</th></tr></thead><tbody>
+<tr><th scope="row">1998 · Earth Tiger</th><td>First paid commission</td><td>Who chooses the final draft, and which revisions does the quoted price cover?</td></tr>
+<tr><th scope="row">1986 · Fire Tiger</th><td>Leading a team</td><td>Which part of a shared result can you document when the next pay review comes around?</td></tr>
+<tr><th scope="row">1974 · Wood Tiger</th><td>A returning customer</td><td>Would the original price still cover all the extra deliveries the customer now expects?</td></tr>
+<tr><th scope="row">1962 · Water Tiger</th><td>Passing on a skill</td><td>Does the invitation cover preparation and follow-up as well as the hour you spend teaching?</td></tr>
+<tr><th scope="row">1950 · Metal Tiger</th><td>Household records</td><td>Could someone reading the account book tell which funds are available for this month’s bills?</td></tr>
+</tbody></table>
+<p>There is a calendar detail worth checking before choosing a row. In the Four Pillars convention used here the year turns at Ipchun, the solar term marking the beginning of spring. A January birthday printed as 1986 on a passport can therefore fall in the previous pillar year. For a birth on the boundary itself, compare the local birth time with the moment the solar term began. The <a href="/en/saju/year-pillar">introduction to the year pillar</a> explains what that pair of characters represents.</p>
+
+<h2 id="tiger-2027-love-and-family">When one partner counts a bonus before it arrives</h2>
+<p>A couple making plans can both count perfectly and still spend the same money twice on paper. Suppose one person puts an expected bonus in a holiday budget and the other quietly reserves it for the cost of moving. Both plans work when considered alone. Put the amount on a single sheet with its expected arrival date, any commitment already made against it, and the amount left for a shared choice. If the bonus changes, both people know which decision needs revisiting. In this setting Direct Wealth is a symbol for what a household can regularly count on.</p>
+<p>The same conversation applies to time. Someone offers to pack orders at a partner’s shop on opening weekend. Six weekends later the shop plans its rota around that offer. One partner remembers a gift, the other remembers an arrangement, and both have good reason for their recollection. Agreeing on a final weekend or arranging a handover makes the contribution visible. A Tiger reading cannot identify a future spouse from this symbol. It can prompt a precise question for the person already across the table. What have we each assumed will be available again next month?</p>
+
+<h2 id="tiger-2027-burnout-and-balance">What sustained effort costs in a Fire Goat year</h2>
+<p>Classical readers use the term seolgi when an element spends its energy producing the next one. Here Wood sustains Fire. A teacher might recognise the pattern after a workshop sells out. The paid session lasted two hours, yet answering questions, updating the handout and clearing the room took another afternoon. Before adding a session, reconstruct the first one from the initial enquiry through the final reply. Include the time when the room or equipment was unavailable for anything else. The resulting schedule gives the teacher a much sounder basis for deciding what a second booking would require.</p>
+<p>The same Fire can have different meanings in two Tiger charts. For a chart that already has abundant Fire and Earth, a reader might ask how much energy is tied up in producing and maintaining existing work. In a cold winter chart warmth can play a different role, helping Wood develop. Birth season, the day pillar, the hour and the current ten-year cycle all affect that interpretation. If you want to use the year reading without a birth time, choose one completed job. Write the amount still due beside the hours of follow-up still promised. Those two entries tell you more about what you can take on next than a list of all the jobs you finished.</p>
+</section>
+`,
+    faq: [
+      { q: '2027년 호랑이띠 운세로 잔금이 들어올 달을 알 수 있나요?', a: '띠만으로 입금 시점을 정할 수 없습니다. 계약상 지급일이 검수 완료 후 30일이라면 검수를 승인한 날짜부터 확인해야 합니다.' },
+      { q: '생시를 모르는 1986년생도 식상생재인지 알 수 있나요?', a: '생년월일로 일간을 확인하면 정화와 기토가 내게 어떤 십성인지 구분할 수 있습니다. 다만 시주가 비어 있으면 원국 전체에서 식상과 재성이 얼마나 힘을 쓰는지는 일부만 판단할 수 있습니다.' },
+    ],
+    faqEn: [
+      { q: 'Can the 2027 Tiger horoscope tell me which month a client will pay?', a: 'The animal sign cannot supply a payment date. If the terms say thirty days after acceptance, the first date to establish is when the client recorded acceptance.' },
+      { q: 'Can I identify my wealth star if I know my birthday but not my birth hour?', a: 'Once the day pillar is established, its stem gives the reference for identifying wealth stars. The missing hour still leaves part of the picture open when assessing their strength and role in the chart.' },
+    ],
+    relatedPosts: [
+      { slug: 'wealth-luck', category: 'saju', title: '일간을 기준으로 보는 사주 재물운' },
+      { slug: 'year-pillar', category: 'saju', title: '태어난 해의 천간과 지지를 읽는 법' },
+    ],
+  },
+]);
 
