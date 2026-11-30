@@ -36,10 +36,11 @@
   5. `rat-2027-monthly-strategy`: 상반기·하반기 결단 타이밍과 띠별 운세 해석의 현실적 한계
 - 작성 지침: 쥐띠(子水)에게 정미년 천간 정화(丁火)는 재성(돈·결과)이지만 지지 미토(未土)는 편관이자 자미원진·육해 작용을 일으킨다. "돈 벌 기회는 들어오나 대인관계 오해·계약 세부 조항 점검이 성패를 가른다"는 고유의 해석 축으로 작성.
 
-[ ] 102. 축미충(丑未沖) 맞는 2027년 소띠, 이직·이사 전에 꼭 확인할 문서운
+[완료] 102. 축미충(丑未沖) 맞는 2027년 소띠, 이직·이사 전에 꼭 확인할 문서운
 - slug: `ox-fortune-2027`
 - 카테고리: `saju`
 - 작성 파일: `lib/blog/saju-posts.ts`
+- 완료 파일: `lib/blog/saju-posts.ts`
 - 권장 seoTitle: `2027년 소띠 운세와 축미충 해법: 이직·이사 변동수 대처와 나이별 문서운`
 - 권장 seoTitleEn: `Ox Zodiac Fortune 2027: Navigating the Chuk-Mi Clash for Career Changes and Real Estate`
 - 메인 키워드 KO: 2027년 소띠 운세, 소띠 2027년 운세

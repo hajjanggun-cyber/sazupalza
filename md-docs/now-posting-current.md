@@ -85,44 +85,45 @@ Updated At: 2026-05-31 KST
 | 65 | INFP 사주 — 감수성과 편인 기운으로 보는 2026 흐름 | `infp-saju` |
 | 77 | 감정선 시작점과 끊김 — 연애 패턴 손금 해석 | `heart-line-palmistry` |
 | 101 | 84년·96년생 쥐띠가 2027년에 돈보다 사람을 먼저 걸러야 하는 이유 | `rat-fortune-2027` |
+| 102 | 축미충(丑未沖) 맞는 2027년 소띠, 이직·이사 전에 꼭 확인할 문서운 | `ox-fortune-2027` |
 
 ---
 
 ## 현재 작성 대상
 
-[완료] 101. 84년·96년생 쥐띠가 2027년에 돈보다 사람을 먼저 걸러야 하는 이유
-- slug: `rat-fortune-2027`
-- 카테고리: `saju`
-- 작성 파일: `lib/blog/saju-posts.ts`
-- 완료 파일: `lib/blog/saju-posts.ts`
-- 권장 seoTitle: `쥐띠 2027년 운세: 자미원진(子未怨嗔) 대인관계 주의점과 84·96·72년생 재물 흐름`
-- 권장 seoTitleEn: `Year of the Rat 2027 Horoscope: Managing Relationship Friction and Money Luck in Korean Saju`
-- 메인 키워드 KO: 쥐띠 2027년 운세, 2027년 쥐띠 운세
-- 메인 키워드 EN: rat zodiac fortune 2027, year of the rat 2027 horoscope korean saju
-- 하위 키워드 KO: 정미년 쥐띠 운세, 1984년생 2027년 운세, 1996년생 2027년 운세, 1972년생 2027년 운세, 1960년생 운세, 자미원진 뜻
-- 하위 키워드 EN: 1984 rat fortune 2027, 1996 rat horoscope 2027, korean zodiac rat 2027 luck, fire goat year rat forecast
-
----
-
-## 다음 작성 예정 상세 (★ 최우선 작성 대상: 102번 소띠 2027년 운세)
-
-[ ] 102. 축미충(丑未沖) 맞는 2027년 소띠, 이직·이사 전에 꼭 확인할 문서운
+[완료] 102. 축미충(丑未沖) 맞는 2027년 소띠, 이직·이사 전에 꼭 확인할 문서운
 - slug: `ox-fortune-2027`
 - 카테고리: `saju`
 - 작성 파일: `lib/blog/saju-posts.ts`
+- 완료 파일: `lib/blog/saju-posts.ts`
 - 권장 seoTitle: `2027년 소띠 운세와 축미충 해법: 이직·이사 변동수 대처와 나이별 문서운`
 - 권장 seoTitleEn: `Ox Zodiac Fortune 2027: Navigating the Chuk-Mi Clash for Career Changes and Real Estate`
 - 메인 키워드 KO: 2027년 소띠 운세, 소띠 2027년 운세
 - 메인 키워드 EN: ox zodiac fortune 2027, year of the ox 2027 horoscope korean saju
 - 하위 키워드 KO: 정미년 소띠 운세, 1985년생 2027년 운세, 1997년생 2027년 운세, 1973년생 2027년 운세, 1961년생 운세, 소띠 축미충
 - 하위 키워드 EN: 1985 ox fortune 2027, 1997 ox horoscope 2027, korean zodiac ox 2027 luck, chuk-mi clash 2027
+
+---
+
+## 다음 작성 예정 상세 (★ 최우선 작성 대상: 103번 호랑이띠 2027년 운세)
+
+[ ] 103. 바쁘기만 했던 호랑이띠, 2027년 정미년에 현금이 모이는 사주 구조
+- slug: `tiger-fortune-2027`
+- 카테고리: `saju`
+- 작성 파일: `lib/blog/saju-posts.ts`
+- 권장 seoTitle: `범띠·호랑이띠 2027년 운세: 식상생재로 결실 맺는 재물운과 86·98·74년생 흐름`
+- 권장 seoTitleEn: `Tiger Zodiac 2027 Saju Forecast: Turning Hard Work into Financial Rewards in the Fire Goat Year`
+- 메인 키워드 KO: 2027년 호랑이띠 운세, 범띠 2027년 운세
+- 메인 키워드 EN: tiger zodiac fortune 2027, year of the tiger 2027 horoscope korean saju
+- 하위 키워드 KO: 2027년 범띠 운세, 정미년 호랑이띠, 1986년생 2027년 운세, 1998년생 2027년 운세, 1974년생 2027년 운세, 1962년생 운세
+- 하위 키워드 EN: 1986 tiger fortune 2027, 1998 tiger horoscope 2027, korean zodiac tiger 2027 money luck
 - 권장 H2 목차 설계:
-  1. `ox-2027-chukmi-clash`: 2027년 정미년이 소띠에게 던지는 화두: 축미충(丑未沖)은 위기인가 판갈이의 신호인가
-  2. `ox-2027-career-and-moving`: 이직·부서 이동·이사처럼 자리가 흔들릴 때 손해 보지 않는 선택 기준
-  3. `ox-2027-birth-year-table`: 나이별 2027년 소띠 흐름 비교 (1997 정축·1985 을축·1973 계축·1961 신축·1949 기축년생)
-  4. `ox-2027-asset-and-document`: 정화(丁火) 인성이 돕는 문서·자격증 운과 묶인 자산을 다루는 법
-  5. `ox-2027-caution-and-limits`: 소화기·관절 피로 다스리기와 생월·일주에 따라 충의 강도가 달라지는 이유
-- 작성 지침: 2027년 정미년과 정면으로 충(丑未沖)을 이루는 소띠 특화 글. 충을 무조건 흉운으로 겁주지 않고, 묵은 환경을 정리하고 부동산·문서·직무 전환을 주도적으로 실행할 때 개운이 된다는 실전 기준을 제시.
+  1. `tiger-2027-output-to-wealth`: 인목(寅木)이 정미년(丁未年)을 만나는 구조: 식상생재(食傷生財)로 열매 맺는 해
+  2. `tiger-2027-business-and-pay`: 벌려 놓은 일에서 현금을 회수하는 타이밍과 과잉 확장을 멈춰야 할 경계선
+  3. `tiger-2027-birth-year-table`: 출생연도별 호랑이띠 2027년 운세 (1998 무인·1986 병인·1974 갑인·1962 임인·1950 경인년생)
+  4. `tiger-2027-love-and-family`: 미토(未土) 정재 기운이 연애·배우자 관계와 가계 재정에 미치는 영향
+  5. `tiger-2027-burnout-and-balance`: 에너지 과소모(설기) 방어법과 사주 원국 화·토 비중에 따른 해석 차이
+- 작성 지침: 2026 병오년에 에너지를 크게 쏟아부었던 호랑이띠(寅木)가 2027 정미년(정화 상관 + 미토 정재)에 실질적인 금전 회수와 안정을 거두는 과정에 집중.
 
 ---
 
@@ -130,7 +131,6 @@ Updated At: 2026-05-31 KST
 
 | 번호 | category | slug | 제목 |
 |---:|---|---|---|
-| 102 | saju | `ox-fortune-2027` | 축미충(丑未沖) 맞는 2027년 소띠, 이직·이사 전에 꼭 확인할 문서운 |
 | 103 | saju | `tiger-fortune-2027` | 바쁘기만 했던 호랑이띠, 2027년 정미년에 현금이 모이는 사주 구조 |
 | 104 | saju | `rabbit-fortune-2027` | 해묘미 삼합 들어오는 토끼띠 2027년 운세: 귀인 만날 때 내 지분 지키는 법 |
 | 105 | saju | `dragon-fortune-2027` | 용띠 2027년 재물·직장 흐름: 경쟁자 늘어날 때 자격·문서로 이기는 법 |
